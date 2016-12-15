@@ -1,4 +1,4 @@
-Go to this [link](ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8085/SG_MICROSERVICE_DATAINGESTOR). Fill out the form and submit a request. 
+Go to this [link](http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8085/SG_MICROSERVICE_DATAINGESTOR). Fill out the form and submit a request. 
 
 The storm detector microservice will create a job in Aurora. Click on "Jobs Page". Then, click on "view jobs" button to view the jobs.
 
